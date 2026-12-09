@@ -21,7 +21,14 @@ Read brief/BRIEF.md and the taste in taste/my-moodboard. Suggest a headline, thr
 ## Step 4: Build
 
 ```
-Build my site. Follow CLAUDE.md exactly: read brief/BRIEF.md and the taste in taste/my-moodboard, show me the plan first, then build it in site/, then take screenshots at phone and desktop size with headless Chrome, look at them, and fix what is wrong until both look finished. Use the photos I listed in the brief.
+Build my landing page for BEYOND THE EDGE 2026.
+
+1. Read CLAUDE.md, brief/BRIEF.md and the taste canvas in taste/my-moodboard: its :root values, its rules, and the Signature and Application pieces.
+2. Before any code, show me a plan: the sections in order, the layout of each, which photo goes where, and the taste rules you will use. Wait for my OK.
+3. Build it in site/ with plain HTML and CSS. Copy the taste values as CSS variables. Use only the photos listed in my brief, as WebP in site/images/, with alt text that says what is in each photo.
+4. Hero: my headline, the date 18 to 20 December 2026, and one "Get tickets" button that shows a demo message. Keep the footer with the disclaimer and the photo credits.
+5. Take screenshots with headless Chrome at 390 px and 1440 px wide. Look at them, compare them with my taste and my brief, and fix the biggest problem first. Repeat until nothing overflows and both sizes look finished.
+6. Tell me in five lines what you built and what I should check.
 ```
 
 ## Step 5: Refine (one at a time)
