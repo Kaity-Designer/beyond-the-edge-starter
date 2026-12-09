@@ -1,29 +1,77 @@
-# BEYOND THE EDGE 2026: starter template
+# From Prompt to Website: your workshop template
 
-A plain HTML and CSS starting point for the workshop **From Prompt to Website**. No build tools, nothing to install.
+This repository is empty on purpose. There is no website in it yet. Tonight you go from a mood board to your own live website, and every site in the room will look different because every mood board is different.
 
-## Put it online in 5 minutes (we do this together in class)
+Everyone builds for the same fictional event, **BEYOND THE EDGE 2026**, a freeride weekend in St. Moritz. The event is the same for everyone. The look is yours.
 
-1. On GitHub, open the template repository and click **Use this template**, then **Create a new repository**. Name it `beyond-the-edge`. Make it **Public**.
-2. In your new repository, open **Settings**, then **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, branch **main**, folder **/ (root)**. Click **Save**.
-4. Wait one or two minutes, refresh, and open the link GitHub shows (it looks like `https://YOUR-NAME.github.io/beyond-the-edge/`).
+## What you need
 
-If you see the demo page, you are ready to build.
+- A laptop with **Google Chrome** and **Node.js** (nodejs.org, the LTS version)
+- A **GitHub** account
+- **Claude Code** with a Claude Pro plan, or an Anthropic API key (we set this up together)
+- A free **Cloudflare** account (dash.cloudflare.com/sign-up)
 
-## What to change in class
+## The six steps
 
-| File | What it is |
+| Step | What you do | Where it goes |
+|---|---|---|
+| 1. Mood board | Collect 6 to 10 images that feel like the site you want | `moodboard/` |
+| 2. Taste | Let the extract-taste skill turn your mood board into colours, fonts and rules | `taste/` |
+| 3. Brief | Fill in the name, the words, the sections and what visitors can do | `brief/BRIEF.md` |
+| 4. Build | Give Claude the build prompt. It plans, builds, looks at its own work and fixes it | `site/` |
+| 5. Refine | One change per prompt. Check on phone and desktop | `site/` |
+| 6. Ship | Put it live on Cloudflare and post your link in the chat | your URL |
+
+The prompts for every step are in `PROMPTS.md`.
+
+## Set up (together, at the start)
+
+1. On GitHub, open this template and click **Use this template**, then **Create a new repository**. Make it **Public**.
+2. Clone it to your laptop and open the folder in your terminal.
+3. Install Claude Code and log in:
+
+   ```
+   npm install -g @anthropic-ai/claude-code
+   claude
+   ```
+
+4. Install the taste skill (choose Claude Code when it asks):
+
+   ```
+   npx skills add https://github.com/ibelick/skills --skill extract-taste
+   ```
+
+## Ship (at the end)
+
+```
+npx wrangler login
+npx wrangler deploy
+```
+
+Wrangler prints your link, something like `https://beyond-the-edge.YOUR-NAME.workers.dev`. Open it on your phone, then post it in the chat.
+
+Save your work to GitHub as well:
+
+```
+git add .
+git commit -m "My Beyond the Edge site"
+git push
+```
+
+## Folders
+
+| Folder | What it is |
 |---|---|
-| `index.html` | The content. Text in CAPITALS is a placeholder for you to replace. |
-| `style.css` | The look. Change the colour and font variables at the top first. |
-| `images/` | Put your chosen photos here (WebP versions from the Drive folder). Keep the paths relative: `images/hero.webp`. |
+| `moodboard/` | Your reference images. Kept on your laptop only, never published (see `.gitignore`) |
+| `taste/` | What extract-taste makes from your mood board: a canvas with your palette, fonts and rules |
+| `brief/` | `BRIEF.md`, the content and structure of your site |
+| `site/` | Your website. Only this folder goes online |
+| `CLAUDE.md` | The rules Claude follows while it builds. You do not need to edit it |
 
 ## Rules
 
 - Keep the footer disclaimer. This is a fictional event.
 - Credit your photographers in the footer.
-- Do not add a real sign-up form or collect anyone's data.
-- Write alt text that describes what is actually in your photo.
-
-The hero photo included is by Josef Pelikán on Unsplash (Unsplash License), taken in Livigno, Italy, not St. Moritz.
+- No real sign-up forms. Do not collect anyone's data.
+- Use photos you are allowed to use: the Beyond the Edge library, or Unsplash with the photographer's name.
+- Mood board images are references only. They do not go on your site.

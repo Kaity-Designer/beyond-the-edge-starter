@@ -1,0 +1,6 @@
+/* Empty on purpose. Claude writes your styles here from your taste. */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.5; }
+img, video { max-width: 100%; height: auto; display: block; }
+.empty { min-height: 70vh; display: grid; place-items: center; margin: 0; padding: 24px; text-align: center; }
+footer { padding: 24px; font-size: 14px; }

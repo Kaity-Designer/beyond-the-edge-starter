@@ -1,0 +1,7 @@
+{
+  // Cloudflare publishes only the site/ folder.
+  // Change "name" if you want a different link: https://NAME.YOUR-ACCOUNT.workers.dev
+  "name": "beyond-the-edge",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}

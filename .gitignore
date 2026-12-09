@@ -1,0 +1,9 @@
+# Mood board images are references from other people's work: keep them on your laptop.
+moodboard/*
+!moodboard/README.md
+# extract-taste keeps a copy of its source for comparison only.
+taste/*/source.*
+check-*.png
+node_modules/
+.wrangler/
+.DS_Store
